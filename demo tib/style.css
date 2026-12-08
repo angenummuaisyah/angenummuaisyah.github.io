@@ -1,0 +1,27 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: aquamarine;
+    margin: 40px;
+}
+
+h1 {
+    color: lightyellow;
+}
+
+h2 {
+    color: cornflowerblue;
+}
+
+p {
+    font-size: 16px;
+    color: mediumpurple;
+}
+
+.highlight {
+    background-color: hotpink;
+    padding: 29px;
+}
+
+img {
+    border-radius: 44px;
+}
